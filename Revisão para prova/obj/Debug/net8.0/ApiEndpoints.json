@@ -1,0 +1,49 @@
+[
+  {
+    "ContainingType": "Revis\u00E3o_para_prova.Controllers.CartinhaController",
+    "Method": "ListarCartinhas",
+    "RelativePath": "api/Cartinha",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Revis\u00E3o_para_prova.Controllers.CartinhaController",
+    "Method": "CriarCartinha",
+    "RelativePath": "api/Cartinha/CriarCartinha",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "cartinhaModels",
+        "Type": "Revis\u00E3o_para_prova.Models.CartinhaModels",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Revis\u00E3o_para_prova.Controllers.WeatherForecastController",
+    "Method": "Get",
+    "RelativePath": "WeatherForecast",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[Revis\u00E3o_para_prova.WeatherForecast, Revis\u00E3o para prova, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "EndpointName": "GetWeatherForecast"
+  }
+]

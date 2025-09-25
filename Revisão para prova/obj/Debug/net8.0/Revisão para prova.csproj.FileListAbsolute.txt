@@ -1,0 +1,36 @@
+C:\Users\gabri\Documents\GitHub\Revisão para prova\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\gabri\Documents\GitHub\Revisão para prova\bin\Debug\net8.0\appsettings.json
+C:\Users\gabri\Documents\GitHub\Revisão para prova\bin\Debug\net8.0\Revisão para prova.staticwebassets.endpoints.json
+C:\Users\gabri\Documents\GitHub\Revisão para prova\bin\Debug\net8.0\Revisão para prova.exe
+C:\Users\gabri\Documents\GitHub\Revisão para prova\bin\Debug\net8.0\Revisão para prova.deps.json
+C:\Users\gabri\Documents\GitHub\Revisão para prova\bin\Debug\net8.0\Revisão para prova.runtimeconfig.json
+C:\Users\gabri\Documents\GitHub\Revisão para prova\bin\Debug\net8.0\Revisão para prova.dll
+C:\Users\gabri\Documents\GitHub\Revisão para prova\bin\Debug\net8.0\Revisão para prova.pdb
+C:\Users\gabri\Documents\GitHub\Revisão para prova\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\gabri\Documents\GitHub\Revisão para prova\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\gabri\Documents\GitHub\Revisão para prova\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\gabri\Documents\GitHub\Revisão para prova\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\gabri\Documents\GitHub\Revisão para prova\obj\Debug\net8.0\Revisão para prova.csproj.AssemblyReference.cache
+C:\Users\gabri\Documents\GitHub\Revisão para prova\obj\Debug\net8.0\Revisão para prova.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gabri\Documents\GitHub\Revisão para prova\obj\Debug\net8.0\Revisão para prova.AssemblyInfoInputs.cache
+C:\Users\gabri\Documents\GitHub\Revisão para prova\obj\Debug\net8.0\Revisão para prova.AssemblyInfo.cs
+C:\Users\gabri\Documents\GitHub\Revisão para prova\obj\Debug\net8.0\Revisão para prova.csproj.CoreCompileInputs.cache
+C:\Users\gabri\Documents\GitHub\Revisão para prova\obj\Debug\net8.0\Revisão para prova.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\gabri\Documents\GitHub\Revisão para prova\obj\Debug\net8.0\Revisão para prova.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\gabri\Documents\GitHub\Revisão para prova\obj\Debug\net8.0\scopedcss\bundle\Revisão para prova.styles.css
+C:\Users\gabri\Documents\GitHub\Revisão para prova\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\gabri\Documents\GitHub\Revisão para prova\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\gabri\Documents\GitHub\Revisão para prova\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\gabri\Documents\GitHub\Revisão para prova\obj\Debug\net8.0\staticwebassets\msbuild.Revisão para prova.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\gabri\Documents\GitHub\Revisão para prova\obj\Debug\net8.0\staticwebassets\msbuild.Revisão para prova.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\gabri\Documents\GitHub\Revisão para prova\obj\Debug\net8.0\staticwebassets\msbuild.build.Revisão para prova.props
+C:\Users\gabri\Documents\GitHub\Revisão para prova\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.Revisão para prova.props
+C:\Users\gabri\Documents\GitHub\Revisão para prova\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.Revisão para prova.props
+C:\Users\gabri\Documents\GitHub\Revisão para prova\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\gabri\Documents\GitHub\Revisão para prova\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\gabri\Documents\GitHub\Revisão para prova\obj\Debug\net8.0\Revis_o .6390DEE2.Up2Date
+C:\Users\gabri\Documents\GitHub\Revisão para prova\obj\Debug\net8.0\Revisão para prova.dll
+C:\Users\gabri\Documents\GitHub\Revisão para prova\obj\Debug\net8.0\refint\Revisão para prova.dll
+C:\Users\gabri\Documents\GitHub\Revisão para prova\obj\Debug\net8.0\Revisão para prova.pdb
+C:\Users\gabri\Documents\GitHub\Revisão para prova\obj\Debug\net8.0\Revisão para prova.genruntimeconfig.cache
+C:\Users\gabri\Documents\GitHub\Revisão para prova\obj\Debug\net8.0\ref\Revisão para prova.dll
